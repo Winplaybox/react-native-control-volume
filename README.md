@@ -92,3 +92,11 @@ class App extends React.Component {
   }
 }
 ```
+
+## Changelog
+
+### 2.0.0
+- Android: AGP 8, SDK 35, namespace, AndroidX, removed `createJSModules`; added `addListener`/`removeListeners` required by `NativeEventEmitter`.
+- Fixed TypeScript typings (they described a non-existent API) — `ControlVolume.getVolume()`, `ControlVolume.change()` and `ControlVolumeEvents`.
+- Removed unused `prop-types` dependency; `react-native` is now a plain peer dependency.
+- CI, weekly Dependabot, npm publish workflow.
