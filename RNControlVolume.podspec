@@ -12,7 +12,7 @@ Pod::Spec.new do |s|
   s.source              = { :git => package['repository']['url'], :tag => "v#{s.version}" }
   s.default_subspec     = 'Master'
   s.requires_arc        = true
-  s.platform            = :ios, "7.0"
+  s.platform            = :ios, "13.4"
   s.preserve_paths      = "**/*.js"
 
   s.subspec 'Master' do |ss|

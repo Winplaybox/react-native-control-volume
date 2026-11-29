@@ -7,7 +7,7 @@ import android.content.BroadcastReceiver;
 import android.content.IntentFilter;
 import android.media.AudioManager;
 
-import android.support.annotation.Nullable;
+import androidx.annotation.Nullable;
 import android.util.Log;
 
 import com.facebook.react.bridge.ActivityEventListener;
@@ -94,6 +94,13 @@ public class RNControlVolumeModule extends ReactContextBaseJavaModule
   public void sendEvent(ReactContext reactContext, String eventName, @Nullable WritableMap params) {
     this.rContext.getJSModule(DeviceEventManagerModule.RCTDeviceEventEmitter.class).emit(eventName, params);
   }
+
+  // Required by NativeEventEmitter on current React Native versions
+  @ReactMethod
+  public void addListener(String eventName) {}
+
+  @ReactMethod
+  public void removeListeners(Integer count) {}
 
   @ReactMethod
   public void getVolume(Promise promise) {

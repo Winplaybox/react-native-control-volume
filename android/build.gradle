@@ -1,13 +1,12 @@
 buildscript {
-    repositories {
-        mavenLocal()
-        mavenCentral()
-        google()
-
-    }
-
-    dependencies {
-        classpath 'com.android.tools.build:gradle:3.2.1'
+    if (project == rootProject) {
+        repositories {
+            google()
+            mavenCentral()
+        }
+        dependencies {
+            classpath 'com.android.tools.build:gradle:8.7.3'
+        }
     }
 }
 
@@ -18,30 +17,32 @@ def safeExtGet(prop, fallback) {
 }
 
 android {
-    compileSdkVersion safeExtGet('compileSdkVersion', 23)
+    namespace "com.winplaybox.ControlVolume"
+    compileSdk safeExtGet('compileSdkVersion', 35)
 
     defaultConfig {
-        minSdkVersion safeExtGet('minSdkVersion', 16)
-        targetSdkVersion safeExtGet('targetSdkVersion', 22)
-        versionCode 1
-        versionName "1.0"
+        minSdk safeExtGet('minSdkVersion', 24)
+        targetSdk safeExtGet('targetSdkVersion', 35)
     }
-    lintOptions {
+    lint {
         abortOnError false
     }
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_1_8
-        targetCompatibility JavaVersion.VERSION_1_8
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
-
 }
 
 repositories {
     mavenLocal()
-    mavenCentral()
+    maven {
+        url "$rootDir/../node_modules/react-native/android"
+    }
     google()
+    mavenCentral()
 }
 
 dependencies {
-    implementation 'com.facebook.react:react-native:+'
+    implementation "com.facebook.react:react-android"
+    implementation "androidx.annotation:annotation:1.9.1"
 }
