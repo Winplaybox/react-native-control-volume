@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Winplaybox/react-native-control-volume.git"
+    "url": "git+https://github.com/winplaybox-npm/react-native-control-volume.git"
   },
   "keywords": [
     "react-native",
@@ -24,9 +24,9 @@
   "author": "winplaybox <winplaybox@gmail.com>",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Winplaybox/react-native-control-volume/issues"
+    "url": "https://github.com/winplaybox-npm/react-native-control-volume/issues"
   },
-  "homepage": "https://github.com/Winplaybox/react-native-control-volume#readme",
+  "homepage": "https://github.com/winplaybox-npm/react-native-control-volume#readme",
   "peerDependencies": {
     "react-native": "*"
   },

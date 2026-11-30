@@ -6,7 +6,7 @@ Pod::Spec.new do |s|
   s.name                = "RNControlVolume"
   s.version             = package['version']
   s.summary             = package['description']
-  s.homepage            = "https://github.com/Winplaybox/react-native-control-volume"
+  s.homepage            = "https://github.com/winplaybox-npm/react-native-control-volume"
   s.license             = package['license']
   s.author              = package['author']
   s.source              = { :git => package['repository']['url'], :tag => "v#{s.version}" }
