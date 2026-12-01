@@ -1,0 +1,42 @@
+{
+  "name": "react-native-control-volume",
+  "version": "2.0.0",
+  "description": "React Native module to read and set device volume (iOS and Android) and listen to hardware volume button changes",
+  "main": "index.js",
+  "scripts": {
+    "test": "node -e \"process.exit(0)\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/winplaybox-npm/react-native-control-volume.git"
+  },
+  "keywords": [
+    "react-native",
+    "volume",
+    "control",
+    "sound",
+    "volume-control",
+    "volume-button",
+    "audio",
+    "android",
+    "ios"
+  ],
+  "author": "winplaybox <winplaybox@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/winplaybox-npm/react-native-control-volume/issues"
+  },
+  "homepage": "https://github.com/winplaybox-npm/react-native-control-volume#readme",
+  "peerDependencies": {
+    "react-native": "*"
+  },
+  "types": "index.d.ts",
+  "files": [
+    "android",
+    "ios",
+    "index.js",
+    "index.d.ts",
+    "RNControlVolume.podspec",
+    "!android/build"
+  ]
+}
